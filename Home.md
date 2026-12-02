@@ -3,7 +3,7 @@
 Welcome to the wiki of the **Student Information System** term project (System Programming, Fall 2026).
 
 ## Pages
-- Weekly progress notes (Week 1, Week 2, Week 3)
+- [[Week 1 Progress|Week-1-Progress]]
 
 ## Links
 - Repository: https://github.com/ranailginkurtt/sis-project
