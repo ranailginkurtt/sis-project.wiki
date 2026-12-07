@@ -4,6 +4,7 @@ Welcome to the wiki of the **Student Information System** term project (System P
 
 ## Pages
 - [[Week 1 Progress|Week-1-Progress]]
+- [[Week 2 Progress|Week-2-Progress]]
 
 ## Links
 - Repository: https://github.com/ranailginkurtt/sis-project
